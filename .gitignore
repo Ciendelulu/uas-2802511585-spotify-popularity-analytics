@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Streamlit secrets (never commit)
+.streamlit/secrets.toml
+
+# Trained model files are large and can be regenerated with: python -m src.pipeline
+models/
+*.joblib
+*.pkl
