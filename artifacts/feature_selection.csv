@@ -1,0 +1,5 @@
+,cv_r2
+all 14 features,0.1523723423356044
+drop loudness,0.14694394272059166
+drop acousticness,0.1398667139537981
+"drop key, mode, time_signature",0.15090171024958224

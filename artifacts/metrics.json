@@ -1,0 +1,194 @@
+{
+  "data_quality": {
+    "raw_rows": 114000,
+    "raw_cols": 21,
+    "missing_rows": 1,
+    "exact_duplicate_rows": 450,
+    "repeated_track_id_rows": 24259,
+    "unique_track_ids": 89741,
+    "track_ids_multi_genre": 16299,
+    "max_genres_one_track": 9,
+    "track_ids_pop_differs": 720,
+    "naive_dedup_acoustic": 1000,
+    "naive_dedup_reggaeton": 74,
+    "track_level_rows": 89740,
+    "song_level_rows": 81206,
+    "extra_versions": 8534,
+    "zero_share_multi_version": 0.4116406897071004,
+    "zero_share_single_version": 0.05205404203560078,
+    "zero_share_raw": 0.1405263157894737,
+    "zero_share_songs": 0.05844395734305347,
+    "median_pop_raw": 35.0,
+    "median_pop_songs": 35.0,
+    "tempo_zero_rows": 157,
+    "time_sig_invalid_rows": 1136,
+    "tempo_missing_songs": 145,
+    "time_sig_missing_songs": 927,
+    "genre_labels": 114,
+    "rows_per_genre": 1000,
+    "multi_version_songs": 4747
+  },
+  "invalid_checks": {
+    "duration_ms == 0": 1,
+    "duration > 10 min": 603,
+    "duration < 1 min": 851,
+    "tempo == 0": 157,
+    "time_signature 0 or 1": 1136,
+    "loudness > 0 dB": 90,
+    "speechiness > 0.66": 880,
+    "speechiness > 0.66 in comedy": 767
+  },
+  "hit_shares": {
+    "50": 0.249870699209418,
+    "60": 0.11558259241927936,
+    "70": 0.037140112799546834,
+    "80": 0.007450188409723419
+  },
+  "artists": {
+    "unique_main_artists": 17648,
+    "top1pct_share": 0.14698421298918798,
+    "top_artists": {
+      "Pritam": 294,
+      "George Jones": 273,
+      "Wolfgang Amadeus Mozart": 262,
+      "Hank Williams": 177,
+      "my little airport": 163
+    }
+  },
+  "explicit_test": {
+    "n_explicit": 6958,
+    "n_not_explicit": 74248,
+    "median_explicit": 39.0,
+    "median_not_explicit": 35.0,
+    "mean_explicit": 39.40126473124461,
+    "mean_not_explicit": 34.87355888374098,
+    "mean_diff": 4.527705847503633,
+    "U": 289476297.5,
+    "p_value": 2.0665352396880807e-62,
+    "rank_biserial": 0.12065987091914399,
+    "ci_naive": [
+      4.036409277447279,
+      5.050477902335583
+    ],
+    "ci_cluster": [
+      3.243140269595508,
+      5.840831838294456
+    ]
+  },
+  "kruskal": {
+    "song_level": {
+      "n": 100044,
+      "H": 36340.324094421885,
+      "df": 113,
+      "p_value": 0.0,
+      "epsilon_squared": 0.36252700985111463
+    },
+    "raw_rows": {
+      "n": 113549,
+      "H": 30955.257124596043,
+      "df": 113,
+      "p_value": 0.0,
+      "epsilon_squared": 0.2718936582588799
+    }
+  },
+  "ols": {
+    "r2": 0.064776876149788,
+    "adj_r2": 0.0646384066318948,
+    "n": 81061,
+    "resid_skew": 0.0019994997805166154,
+    "resid_kurtosis": -0.46375779144254814
+  },
+  "split": {
+    "train": 64183,
+    "test": 17023,
+    "shared_artists": 0,
+    "mean_pop_train": 35.452565321035166,
+    "mean_pop_test": 34.54115020854139
+  },
+  "leakage_demo": {
+    "r2_random_split": 0.1760999070050706,
+    "r2_artist_split": 0.1410097523586964
+  },
+  "pred_spread": {
+    "actual_sd": 19.54302413356782,
+    "pred_sd": 7.183336784246378
+  },
+  "robust": {
+    "r2_within_genre": 0.026762286066218666
+  },
+  "sensitivity_info": {
+    "zero_share": 0.06968696894318153,
+    "mean_pop": 34.25706228603798,
+    "mean_pop_main": 35.261507770361796
+  },
+  "best_params": {
+    "min_samples_leaf": 5,
+    "max_features": 0.33
+  },
+  "test": {
+    "Baseline": {
+      "R2": -0.0021750759545127174,
+      "MAE": 16.1798227366947,
+      "RMSE": 19.563691719326776
+    },
+    "Linear Regression": {
+      "R2": 0.04919241962403864,
+      "MAE": 15.519219633193226,
+      "RMSE": 19.055718544803863
+    },
+    "Random Forest (tuned)": {
+      "R2": 0.146638348018706,
+      "MAE": 14.315040793660595,
+      "RMSE": 18.052841670355267
+    },
+    "HistGradientBoosting": {
+      "R2": 0.13769502076496842,
+      "MAE": 14.408228003438849,
+      "RMSE": 18.147193029277478
+    }
+  },
+  "ladder": {
+    "Audio only": {
+      "R2": 0.146638348018706,
+      "MAE": 14.315040793660595,
+      "RMSE": 18.052841670355267
+    },
+    "Genre only": {
+      "R2": 0.3987967852872899,
+      "MAE": 10.566137384517631,
+      "RMSE": 15.152687228963504
+    },
+    "Audio + genre": {
+      "R2": 0.4187128395846845,
+      "MAE": 10.450842069720162,
+      "RMSE": 14.899592028525715
+    },
+    "Audio + genre (no mood/context lists)": {
+      "R2": 0.38511083964968185,
+      "MAE": 10.980105461546433,
+      "RMSE": 15.324186555053982
+    }
+  },
+  "cv_compare": {
+    "Baseline (predict train mean)": {
+      "cv_r2_mean": -0.001206886332494639,
+      "cv_r2_sd": 0.0017688871265567907,
+      "cv_mae_mean": 16.124254884530806
+    },
+    "Multiple Linear Regression": {
+      "cv_r2_mean": 0.06342855181155438,
+      "cv_r2_sd": 0.01778473460581506,
+      "cv_mae_mean": 15.280597539887726
+    },
+    "Random Forest": {
+      "cv_r2_mean": 0.14792756640493984,
+      "cv_r2_sd": 0.013637323351748363,
+      "cv_mae_mean": 14.120115834325441
+    },
+    "Gradient Boosting (HistGB)": {
+      "cv_r2_mean": 0.1500951207345672,
+      "cv_r2_sd": 0.01486305960260745,
+      "cv_mae_mean": 14.179762955847252
+    }
+  }
+}
